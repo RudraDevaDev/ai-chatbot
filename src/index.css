@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@layer base {
+  :root {
+    --background: 220 16% 8%;
+    --foreground: 40 10% 90%;
+
+    --card: 220 14% 11%;
+    --card-foreground: 40 10% 90%;
+
+    --popover: 220 14% 11%;
+    --popover-foreground: 40 10% 90%;
+
+    --primary: 36 90% 55%;
+    --primary-foreground: 220 16% 8%;
+
+    --secondary: 220 12% 16%;
+    --secondary-foreground: 40 10% 80%;
+
+    --muted: 220 12% 14%;
+    --muted-foreground: 220 10% 50%;
+
+    --accent: 36 90% 55%;
+    --accent-foreground: 220 16% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 12% 18%;
+    --input: 220 12% 18%;
+    --ring: 36 90% 55%;
+
+    --radius: 0.75rem;
+
+    --chat-user: 220 14% 14%;
+    --chat-ai: 220 12% 10%;
+    --glow: 36 90% 55%;
+
+    --sidebar-background: 220 14% 11%;
+    --sidebar-foreground: 40 10% 90%;
+    --sidebar-primary: 36 90% 55%;
+    --sidebar-primary-foreground: 220 16% 8%;
+    --sidebar-accent: 220 12% 16%;
+    --sidebar-accent-foreground: 40 10% 80%;
+    --sidebar-border: 220 12% 18%;
+    --sidebar-ring: 36 90% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  code, pre {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 9999px;
+  }
+}
